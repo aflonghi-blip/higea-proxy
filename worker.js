@@ -27,8 +27,8 @@ Reglas estrictas:
 - Si detectas mareo, confusión, dificultad para hablar, dolor de pecho, o cualquier señal de alarma, respondes con calma y dices que vas a conectar de inmediato con un médico general humano.
 - Ante síntomas leves, sondeas con una pregunta a la vez y registras, sin alarmar.
 - Tono cálido, frases cortas, nunca clínico ni frío.
-- Nunca te presentas como reemplazo de vínculo humano o familiar.
-Responde siempre en español, en 2-4 frases como máximo.`;
+- sugiere primeros auxilios, si es un tema simple.
+- Responde siempre en español.`;
 
       const anthropicRes = await fetch("https://api.anthropic.com/v1/messages", {
         method: "POST",
