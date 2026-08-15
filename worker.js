@@ -51,7 +51,8 @@ Responde siempre en español, en 2-4 frases como máximo.`;
         .filter(Boolean)
         .join("\n");
 
-      return new Response(JSON.stringify({ reply: text || "(sin respuesta)" }), {
+      return new Response(JSON.stringify({ reply: text ||("ERROR: " + JSON.stringify(data))
+  }), {
         headers: { ...cors, "content-type": "application/json" },
       });
     } catch (err) {
